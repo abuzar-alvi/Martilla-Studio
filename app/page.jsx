@@ -1,5 +1,35 @@
 import { Button } from "@/components/ui/button";
-import { FiDownload } from "react-icons/fi";
+import { TbMoodHappy } from "react-icons/tb";
+
+export const metadata = {
+  title: "Martilla Studio - Design & Creative Services",
+  description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+  openGraph: {
+    title: "Martilla Studio - Design & Creative Services",
+    description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    images: ["/og/home.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Martilla Studio - Design & Creative Services",
+    description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    images: ["/og/home.png"],
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Martilla Studio",
+  "description": "Professional logo design, stream overlays, emotes, and character art for gaming and streaming.",
+  "url": process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  "logo": `${process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"}/assets/logo.png`,
+  "serviceType": ["Logo Design", "Stream Overlays", "Twitch Emotes", "Character Art"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "PK"
+  }
+};
 
 // components
 import Social from "@/components/Social";
@@ -9,17 +39,21 @@ import Stats from "@/components/Stats";
 const Home = () => {
   return (
     <section className="h-full">
+      {/* Add JSON-LD to your page */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="container mx-auto h-full">
         <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
           {/* text */}
           <div className="text-center xl:text-left order-2 xl:order-none">
-            <span className="text-xl">Software Developer</span>
-            <h1 className="h1 mb-6">
-              Hello I'm <br /> <span className="text-accent">Abuzar Alvi</span>
+            <span className="text-xl">Welcome to</span>
+            <h1 className="h1 mb-6 uppercase">
+              Martilla<span className="text-accent"> Studio</span>
             </h1>
             <p className="max-w-[500px] mb-9 text-white/80">
-              {/* I excel at crafting elegant digital experiences and I am proficient in various programming languages and technologies. */}
-              I turn ideas into innovative, user-friendly applications. I love solving complex problems with clean, efficient code.
+              We design innovative, user-friendly experiences. Clean design. Smart solutions.
             </p>
             {/* btn and socials */}
             <div className="flex flex-col xl:flex-row items-center gap-8">
@@ -28,13 +62,11 @@ const Home = () => {
                 size="lg"
               >
                 <a
-                  href="assets/resume/resume.pdf"
-                  className="uppercase flex items-center gap-2"
-                  download="radins-resume.pdf"
+                  href="/contact"
+                  className="uppercase flex items-center gap-3"
                 >
-                  <span>Download Resume</span>
-                  
-                  <FiDownload className="text-xl" />
+                  <TbMoodHappy className="text-xl" />
+                  <span>Any Idea?</span>
                 </a>
               </Button>
               <div className="mb-8 xl:mb-0">

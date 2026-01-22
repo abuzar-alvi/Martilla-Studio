@@ -15,10 +15,6 @@ const links = [
     path: "/services",
   },
   {
-    name: "resume",
-    path: "/resume",
-  },
-  {
     name: "work",
     path: "/work",
   },
@@ -40,7 +36,7 @@ const MobileNav = () => {
         <div className="mt-32 mb-10 text-center text-2xl">
           <Link href='/'>
             <h1 className="text-4xl font-semibold">
-              RaDin<span className="text-accent">.</span>
+              M<span className="text-accent">S</span>
             </h1>
           </Link>
         </div>

@@ -1,14 +1,12 @@
 import Link from "next/link";
 
-import { FaGithub, FaLinkedinIn, FaYoutube, FaTwitter, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaTwitter, FaInstagram, FaDiscord, FaTiktok } from "react-icons/fa";
 
 const socials = [
-  { icon: <FaGithub />, path: "https://github.com/RaDins-18" },
-  { icon: <FaInstagram />, path: "https://www.instagram.com/radinsterritory/" },
-  { icon: <FaFacebook />, path: "https://www.facebook.com/profile.php?id=61562026917473" },
-  // { icon: <FaLinkedinIn />, path: "" },
-  // { icon: <FaYoutube />, path: "" },
-  // { icon: <FaTwitter />, path: "" },
+  { icon: <FaTwitter />, path: process.env.NEXT_PUBLIC_TWITTER_URL || "" },
+  { icon: <FaInstagram />, path: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "" },
+  { icon: <FaDiscord />, path: process.env.NEXT_PUBLIC_DISCORD_URL || "" },
+  { icon: <FaTiktok />, path: process.env.NEXT_PUBLIC_TIKTOK_URL || "" },
 ];
 
 const Social = ({ containerStyles, iconStyles }) => {

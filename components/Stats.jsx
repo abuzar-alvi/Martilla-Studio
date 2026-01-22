@@ -4,20 +4,20 @@ import CountUp from "react-countup";
 
 const stats = [
   {
-    num: 5,
+    num: 3,
     text: "Years of experience",
   },
   {
-    num: 26,
+    num: 100,
     text: "Projects completed",
   },
   {
-    num: 8,
-    text: "Technologies mastered",
+    num: 50,
+    text: "Happy clients",
   },
   {
     num: 500,
-    text: "Code commits",
+    text: "Design created",
   },
 ]
 
@@ -39,11 +39,10 @@ const Stats = () => {
                   className="text-4xl xl:text-6xl font-extrabold"
                 />
                 <p
-                  className={`${
-                    item.text.length < 15 ? "max-w-[100px]" : "max-w-[150px]"
-                  } leading-snug text-white/80`}
+                  className={`${item.text.length < 15 ? "max-w-[100px]" : "max-w-[150px]"
+                    } leading-snug text-white/80`}
                 >
-                    {item.text}
+                  {item.text}
                 </p>
               </div>
             );
