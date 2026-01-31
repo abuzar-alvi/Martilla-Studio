@@ -39,8 +39,8 @@ const MobileNav = () => {
             <Image
               src="/logo.svg"
               alt="Gixel Studio Logo"
-              width={64}
-              height={64}
+              width={48}
+              height={48}
               className="object-contain mx-auto"
             />
           </Link>

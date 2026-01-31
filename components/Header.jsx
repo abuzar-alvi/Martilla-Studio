@@ -18,7 +18,7 @@ const Header = () => {
             width={48}
             height={48}
             priority
-            className="object-contain"
+            className="object-contain w-[38px] h-[38px] xl:w-[48px] xl:h-[48px]"
           />
         </Link>
 
