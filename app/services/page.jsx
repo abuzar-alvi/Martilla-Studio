@@ -1,17 +1,17 @@
 import ServicesPage from "@/components/ServicesPage";
 
 export const metadata = {
-  title: "Services",
+  title: "Our Premium Design Services | Custom Logos & Overlays",
   description: "Explore Gixel Studio's premium design services: dynamic stream overlays, custom logos, and character art for streamers.",
   keywords: ["Design Services", "Gaming Logos", "Twitch Overlays", "Character Illustration", "Gixel Studio Services"],
   openGraph: {
-    title: "Our Services | Professional Gaming Graphics",
+    title: "Premium Design Services | Custom Logos & Gaming Graphics",
     description: "Explore Gixel Studio's premium design services: dynamic stream overlays, custom logos, and character art for streamers.",
     images: ["/og/services.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Our Services | Professional Gaming Graphics",
+    title: "Premium Design Services | Custom Logos & Gaming Graphics",
     description: "Explore Gixel Studio's premium design services: dynamic stream overlays, custom logos, and character art for streamers.",
     images: ["/og/services.webp"],
   },

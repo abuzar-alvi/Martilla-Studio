@@ -1,17 +1,17 @@
 import WorkPage from "@/components/WorkPage";
 
 export const metadata = {
-  title: "Work Portfolio",
+  title: "Elite Work Portfolio | Professional Design Showcase",
   description: "Browse Gixel Studio's elite portfolio featuring high-quality logos, animated stream overlays, and custom character art.",
   keywords: ["Portfolio", "Design Work", "Creative Showcase", "Twitch Graphics Portfolio", "Gixel Studio Projects"],
   openGraph: {
-    title: "Work Portfolio | Creative Design Showcase",
+    title: "Our Elite Design Portfolio | Logos, Overlays & Character Art",
     description: "Browse Gixel Studio's elite portfolio featuring high-quality logos, animated stream overlays, and custom character art.",
     images: ["/og/work.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Work Portfolio | Creative Design Showcase",
+    title: "Our Elite Design Portfolio | Logos, Overlays & Character Art",
     description: "Browse Gixel Studio's elite portfolio featuring high-quality logos, animated stream overlays, and custom character art.",
     images: ["/og/work.webp"],
   },

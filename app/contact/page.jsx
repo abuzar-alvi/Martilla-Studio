@@ -1,17 +1,17 @@
 import ContactPage from "@/components/ContactPage";
 
 export const metadata = {
-  title: "Contact",
+  title: "Get in Touch | Contact Gixel Studio for Custom Designs",
   description: "Contact Gixel Studio for custom logo design, stream overlays, and character art. Let's build your brand together.",
   keywords: ["Contact Gixel Studio", "Design Inquiries", "Hire Designer", "Twitch Graphics Contact"],
   openGraph: {
-    title: "Contact Us | Gixel Studio Portfolio",
+    title: "Contact Gixel Studio | Hire Us for Logo & Graphic Design",
     description: "Contact Gixel Studio for custom logo design, stream overlays, and character art. Let's build your brand together.",
     images: ["/og/contact.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | Gixel Studio Portfolio",
+    title: "Contact Gixel Studio | Hire Us for Logo & Graphic Design",
     description: "Contact Gixel Studio for custom logo design, stream overlays, and character art. Let's build your brand together.",
     images: ["/og/contact.webp"],
   },
