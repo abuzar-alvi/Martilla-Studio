@@ -16,10 +16,10 @@ const poppins = Poppins({
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   title: {
-    default: "Gixel Studio - Design & Creative Services",
-    template: "%s - Gixel Studio",
+    default: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+    template: "%s | Gixel Studio",
   },
-  description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+  description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
   keywords: [
     "Logo Design",
     "Stream Overlays",
@@ -37,8 +37,8 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-    title: "Gixel Studio - Design & Creative Services",
-    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    title: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+    description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
     siteName: "Gixel Studio",
     images: [
       {
@@ -51,8 +51,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gixel Studio - Design & Creative Services",
-    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    title: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+    description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
     images: ["/og/home.webp"],
   },
   robots: {

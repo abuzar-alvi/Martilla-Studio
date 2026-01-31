@@ -2,17 +2,17 @@ import { Button } from "@/components/ui/button";
 import { TbMoodHappy } from "react-icons/tb";
 
 export const metadata = {
-  title: "Gixel Studio - Design & Creative Services",
-  description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+  title: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+  description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
   openGraph: {
-    title: "Gixel Studio - Design & Creative Services",
-    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    title: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+    description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
     images: ["/og/home.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gixel Studio - Design & Creative Services",
-    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    title: "Gixel Studio | Premium Logo Design & Gaming Graphics",
+    description: "Elevate your brand with Gixel Studio. We specialize in premium logo design, stream overlays, and character art for gamers and creators worldwide.",
     images: ["/og/home.webp"],
   },
 };

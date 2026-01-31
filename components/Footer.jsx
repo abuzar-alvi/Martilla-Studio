@@ -11,7 +11,7 @@ const Footer = () => {
                             &copy; {new Date().getFullYear()} Gixel Studio. All rights reserved.
                         </p>
                         <a href={`mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL}`} className="text-accent hover:underline text-sm mt-1">
-                            {process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@gixelstudio.com"}
+                            {process.env.NEXT_PUBLIC_CONTACT_EMAIL || "gixelstudiocontact@gmail.com"}
                         </a>
                     </div>
 
