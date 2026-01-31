@@ -1,9 +1,10 @@
 "use client";
 
-import { Sheet, SheetContent, SheetTrigger , SheetClose } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { CiMenuFries } from "react-icons/ci";
+import Image from "next/image";
 
 const links = [
   {
@@ -35,9 +36,13 @@ const MobileNav = () => {
         {/* logo */}
         <div className="mt-32 mb-10 text-center text-2xl">
           <Link href='/'>
-            <h1 className="text-4xl font-semibold">
-              M<span className="text-accent">S</span>
-            </h1>
+            <Image
+              src="/logo.svg"
+              alt="Gixel Studio Logo"
+              width={64}
+              height={64}
+              className="object-contain mx-auto"
+            />
           </Link>
         </div>
         {/* nav */}

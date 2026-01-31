@@ -7,16 +7,11 @@ const Footer = () => {
                 <div className="flex flex-col xl:flex-row justify-between items-center gap-8 text-center xl:text-left">
                     {/* logo & copyright */}
                     <div className="flex flex-col gap-2">
-                        <Link href="/">
-                            <h1 className="text-3xl font-semibold">
-                                M<span className="text-accent">S</span>
-                            </h1>
-                        </Link>
                         <p className="text-white/60 text-sm">
-                            &copy; {new Date().getFullYear()} Martilla Studio. All rights reserved.
+                            &copy; {new Date().getFullYear()} Gixel Studio. All rights reserved.
                         </p>
                         <a href={`mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL}`} className="text-accent hover:underline text-sm mt-1">
-                            {process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@martillastudio.com"}
+                            {process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@gixelstudio.com"}
                         </a>
                     </div>
 

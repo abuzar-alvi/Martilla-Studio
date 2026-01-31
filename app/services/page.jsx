@@ -3,17 +3,17 @@ import ServicesPage from "@/components/ServicesPage";
 export const metadata = {
   title: "Services",
   description: "Specialized design services including logo design, stream overlays, character art, and brand identity for streamers and gamers.",
-  keywords: ["Design Services", "Gaming Logos", "Twitch Overlays", "Character Illustration", "Martilla Studio Services"],
+  keywords: ["Design Services", "Gaming Logos", "Twitch Overlays", "Character Illustration", "Gixel Studio Services"],
   openGraph: {
-    title: "Services - Martilla Studio",
+    title: "Services - Gixel Studio",
     description: "Specialized design services including logo design, stream overlays, character art, and brand identity for streamers and gamers.",
-    images: ["/og/services.png"],
+    images: ["/og/services.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services - Martilla Studio",
+    title: "Services - Gixel Studio",
     description: "Specialized design services including logo design, stream overlays, character art, and brand identity for streamers and gamers.",
-    images: ["/og/services.png"],
+    images: ["/og/services.webp"],
   },
 };
 
@@ -24,7 +24,7 @@ const jsonLd = {
   "url": `${process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"}/services`,
   "provider": {
     "@type": "ProfessionalService",
-    "name": "Martilla Studio",
+    "name": "Gixel Studio",
     "url": process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
   },
   "description": "Professional logo design, stream overlays, emotes, and character art for gaming and streaming.",

@@ -18,7 +18,7 @@ import { motion } from "framer-motion";
 
 
 const ContactPage = () => {
-    const [state, handleSubmit] = useForm(process.env.NEXT_PUBLIC_FORMSPREE_KEY || "xnnaqagg");
+    const [state, handleSubmit] = useForm(process.env.NEXT_PUBLIC_FORMSPREE_KEY || "mgoyrjno");
     if (state.succeeded) {
         return <p className="h-[80vh] flex justify-center items-center text-4xl text-center">Message sent successfully!</p>;
     }

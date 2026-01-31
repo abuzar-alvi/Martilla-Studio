@@ -2,25 +2,25 @@ import { Button } from "@/components/ui/button";
 import { TbMoodHappy } from "react-icons/tb";
 
 export const metadata = {
-  title: "Martilla Studio - Design & Creative Services",
-  description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+  title: "Gixel Studio - Design & Creative Services",
+  description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
   openGraph: {
-    title: "Martilla Studio - Design & Creative Services",
-    description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
-    images: ["/og/home.png"],
+    title: "Gixel Studio - Design & Creative Services",
+    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    images: ["/og/home.webp"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Martilla Studio - Design & Creative Services",
-    description: "Martilla Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
-    images: ["/og/home.png"],
+    title: "Gixel Studio - Design & Creative Services",
+    description: "Gixel Studio is a premier design studio specializing in logo design, stream overlays, emotes, and character art. Discover innovative and clean design solutions for your brand.",
+    images: ["/og/home.webp"],
   },
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Martilla Studio",
+  "name": "Gixel Studio",
   "description": "Professional logo design, stream overlays, emotes, and character art for gaming and streaming.",
   "url": process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   "logo": `${process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"}/assets/logo.png`,
@@ -50,7 +50,7 @@ const Home = () => {
           <div className="text-center xl:text-left order-2 xl:order-none">
             <span className="text-xl">Welcome to</span>
             <h1 className="h1 mb-6 uppercase">
-              Martilla<span className="text-accent"> Studio</span>
+              Gixel<span className="text-accent"> Studio</span>
             </h1>
             <p className="max-w-[500px] mb-9 text-white/80">
               We design innovative, user-friendly experiences. Clean design. Smart solutions.

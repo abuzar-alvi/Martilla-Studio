@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Button } from "./ui/button";
+import Image from "next/image";
 
 // components
 import Nav from "./Nav";
@@ -11,9 +12,14 @@ const Header = () => {
       <div className="container mx-auto flex justify-between items-center">
         {/* logo */}
         <Link href="/">
-          <h1 className="text-4xl font-semibold">
-            M<span className="text-accent">S</span>
-          </h1>
+          <Image
+            src="/logo.svg"
+            alt="Gixel Studio Logo"
+            width={48}
+            height={48}
+            priority
+            className="object-contain"
+          />
         </Link>
 
         {/* desktop nav & hire me button */}
