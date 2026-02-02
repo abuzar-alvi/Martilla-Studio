@@ -8,15 +8,15 @@ const stats = [
     text: "Years of experience",
   },
   {
-    num: 100,
+    num: 92,
     text: "Projects completed",
   },
   {
-    num: 50,
+    num: 45,
     text: "Happy clients",
   },
   {
-    num: 500,
+    num: 486,
     text: "Design created",
   },
 ]
